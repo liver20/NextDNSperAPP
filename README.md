@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="nextdns-perapp-social-preview.png" alt="NextDNS Per-App Icon" width="128" />
+  <img src="Code_Generated_Image.png" alt="NextDNS Per-App Icon" width="128" />
   <h1>NextDNS Per-App</h1>
   <p>
     <strong>Cliente NextDNS (DNS-over-HTTPS) selectivo por aplicación para Android, sin root.</strong>
